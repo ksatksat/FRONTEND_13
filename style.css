@@ -1,0 +1,52 @@
+.grid-container{
+    width: 70%;
+    min-height: 1000px;
+    margin: 40px auto;
+    background-color: #89ABE3FF;
+    /*The CSS property display: grid;
+        turns an element into a grid container,
+        enabling you to create complex,
+        two-dimensional layouts easily. Here’s an overview of what it does:*/
+    display: grid;
+    /*grid-template-columns: 1fr 1fr 1fr; this is the same as below with repeat() function*/
+    grid-template-columns: repeat(3, 1fr);
+    /*if you want to add gaps between elements of grid*/
+    grid-column-gap: 16px;
+    grid-row-gap: 24px;
+/*эта строка передвинет 5 элемент и поставит его в пустующее пространство*/
+/*dense это то как будут расположены элементы пытяются избежать пустот*/
+    grid-auto-flow: dense;
+}
+.box{
+    background-color: #FCF6F5FF;
+    /*The CSS property display: flex;
+        turns an element into a flex container,
+        which makes it easier to design responsive 
+        and dynamic one-dimensional layouts. Here’s an overview:*/
+    display: flex;
+    align-items: center;
+    /*The justify-content: center;
+        property is used within Flexbox or Grid containers 
+        to align and distribute the extra space 
+        along the main axis. In simpler terms,
+        it centers the child elements within the container 
+        horizontally (or vertically, if the main axis is vertical).*/
+    justify-content: center;
+    color: black;
+    font-size: 32px;
+    font-weight: bold;
+    border: 1px solid black;
+}
+.grid-elem1{
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+.grid-elem2{
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+.grid-elem4{
+    /*2 это начальная колонна, конечная колонна это ставится после слэша
+    слово span означает сколько колонн должен занимать элемент*/
+    grid-column: 2 / span 2;
+}
